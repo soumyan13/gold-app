@@ -46,8 +46,7 @@ const TermsConditions = () => {
             borderBottom: `2px solid ${GOLD}`,
           }}
         >
-          Terms & Conditions – Aishwarya Gold Company Digital Platform (Demo
-          Version)
+          Terms & Conditions
         </h1>
 
         {/* Introductory Paragraph */}
@@ -104,7 +103,7 @@ const TermsConditions = () => {
         </h2>
         <ul style={{ paddingLeft: "25px", marginBottom: "20px", listStyleType: "disc", fontSize: "16px" }}>
           <li style={{ marginBottom: "5px" }}>
-            Any “payments,” “savings plans,” or “redemptions” shown in this
+            Any payments, savings plans or redemptions shown in this
             version are mock features.
           </li>
           <li style={{ marginBottom: "5px" }}>
@@ -112,7 +111,7 @@ const TermsConditions = () => {
             tool.
           </li>
           <li style={{ marginBottom: "5px" }}>
-            This build is not linked to any financial institution, bank account,
+            This build is not linked to any financial institution, bank account
             or payment gateway.
           </li>
         </ul>
@@ -136,7 +135,7 @@ const TermsConditions = () => {
             financial loss or misinterpretation based on this demo.
           </li>
           <li style={{ marginBottom: "5px" }}>Investment decisions influenced by the mock data presented.</li>
-          <li style={{ marginBottom: "5px" }}>Assumptions made regarding pricing, offers, or returns.</li>
+          <li style={{ marginBottom: "5px" }}>Assumptions made regarding pricing, offers or returns.</li>
           <li style={{ marginBottom: "5px" }}>
             This version is strictly for evaluation and carries no guarantees or
             warranties.

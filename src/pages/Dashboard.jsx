@@ -79,13 +79,13 @@ const Dashboard = () => {
       icon: "🛡️", // Shield/Trust icon placeholder
       title: "Legacy of Trust",
       description:
-        "Invest with confidence, backed by Aishwarya Gold Palace's decades of experience and commitment to quality.",
+        "Invest with confidence, backed by Aishwarya Gold company decades of experience and commitment to quality.",
     },
     {
       icon: "💰", // Savings/Wallet icon placeholder
       title: "Flexible Savings",
       description:
-        "Start your gold investment journey with easy monthly savings plans or simple one-time purchases.",
+        "Start your gold investment journey with one time, SIP and AG Plan purchases.",
     },
     {
       icon: "📱", // Mobile/Digital icon placeholder
@@ -159,7 +159,7 @@ const Dashboard = () => {
             >
               Seamlessly invest in digital gold through flexible savings plans,
               backed by the decades-long legacy of trust from Aishwarya Gold
-              Palace.
+              Company.
             </p>
 
             {/* Buttons */}

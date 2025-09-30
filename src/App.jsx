@@ -4,8 +4,7 @@ import Dashboard from "./pages/Dashboard";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsConditions from "./pages/TermsConditions";
 import DeleteAccount from "./pages/DeleteAccount";
-import AboutUs from "./pages/AboutUs";
-import ContactUs from "./pages/ContactUs";
+
 
 function App() {
   return (

@@ -14,20 +14,20 @@ const Footer = () => {
     // Base style: links in a row (desktop)
     flexDirection: "row",
     // Flex-wrap allows links to wrap onto a new line if the screen is too narrow
-    flexWrap: "wrap", 
+    flexWrap: "wrap",
     justifyContent: "center",
     alignItems: "center",
     // Add margin/padding adjustment for small screen wrapping
-    padding: "0 10px", 
+    padding: "0 10px",
   };
-  
+
   // Style for individual links
   const linkStyle = {
     color: LIGHT_TEXT,
     textDecoration: "none",
     transition: "color 0.3s",
     // Add some padding to increase touch area on mobile
-    padding: "5px 10px", 
+    padding: "5px 10px",
     whiteSpace: "nowrap", // Prevents words in the link from breaking
     textAlign: "center",
   };
@@ -42,7 +42,7 @@ const Footer = () => {
         background: DARK_BG,
         color: LIGHT_TEXT,
         // Use flexible vertical padding
-        padding: "1.5rem 1rem", 
+        padding: "1.5rem 1rem",
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
@@ -72,19 +72,19 @@ const Footer = () => {
         >
           Terms & Conditions
         </Link>
-        
       </div>
-      
+
       {/* Copyright Text */}
       <div
-        style={{ 
-          fontSize: "0.85rem", 
-          color: "#ccc", 
+        style={{
+          fontSize: "0.85rem",
+          color: "#ccc",
           textAlign: "center", // Ensures text is centered if it wraps
-          padding: "0 10px" // Prevents overflow on very narrow screens
+          padding: "0 10px", // Prevents overflow on very narrow screens
         }}
       >
-        © {new Date().getFullYear()} Aishwarya Gold. All Rights Reserved.
+        © {new Date().getFullYear()} Aishwarya Gold Company. All Rights
+        Reserved.
       </div>
     </footer>
   );

@@ -47,7 +47,7 @@ const PrivacyPolicy = () => {
             borderBottom: `2px solid ${GOLD}`,
           }}
         >
-          Privacy Policy – Aishwarya Gold Digital Platform (Demo Version)
+          Privacy Policy 
         </h1>
 
         <p
@@ -119,7 +119,7 @@ const PrivacyPolicy = () => {
           }}
         >
           <li style={{ marginBottom: "5px" }}>
-            Name, mobile number, or email (for testing account setup).
+            Name, mobile number (for testing account setup).
           </li>
           <li style={{ marginBottom: "5px" }}>
             KYC details or payment inputs (simulated only, not stored).
@@ -133,7 +133,7 @@ const PrivacyPolicy = () => {
             fontSize: "16px",
           }}
         >
-          ➡ Please note: No real financial or personal information is collected,
+           Please note: No real financial or personal information is collected,
           verified, or stored in this demo version.
         </p>
 
@@ -221,7 +221,7 @@ const PrivacyPolicy = () => {
         <p style={{ marginBottom: "20px", fontSize: "16px" }}>
           This Privacy Policy applies to the demo version only. The official
           release will include a detailed Privacy Policy covering real
-          transactions, data processing, and user rights. Aishwarya Gold Palace
+          transactions, data processing, and user rights. Aishwarya Gold company
           reserves the right to update this policy as features evolve.
         </p>
 
